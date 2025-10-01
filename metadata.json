@@ -1,0 +1,5 @@
+{
+  "name": "Tableau AI Documentation Generator",
+  "description": "An AI-powered application that reads Tableau workbook metadata and automatically generates comprehensive, professional documentation in Markdown format.",
+  "requestFramePermissions": []
+}
